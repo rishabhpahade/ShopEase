@@ -1,4 +1,5 @@
 # ShopEase
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black?logo=vercel)](https://shop-ease-eight-xi.vercel.app/)
 
 A small e-commerce web application built with Flask and SQLite: product catalogue, search and category filtering, cart, checkout, order history, user profiles, and an admin area for products and orders.
 
